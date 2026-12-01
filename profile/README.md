@@ -1,10 +1,10 @@
-<!-- Optional: Centered Banner Image -->
+<!-- Centered Banner Image -->
 <div align="center">
-  <img src="https://github.com/Omni-Applications-UK/.github/blob/main/profile/Omni-Banner.png?raw=true" alt="Organization Banner" width="100%" />
+  <img src="https://github.com/Omni-Applications-UK/.github/blob/main/profile/Omni-Banner.png?raw=true" alt="Omni-Applications Banner" width="100%" />
   
-  # Welcome to Omni-Applications!👋
+  # Welcome to Omni-Applications 👋
   
-  Omni-Applications builds and runs everything, and anything, technical. From building websites, to hosting storage management systems, we are the one organization for it all.
+  **End-to-end software development and IT solutions—from custom websites to hosted storage management systems.**
   
   <!-- [![Website](https://img.shields.io/badge/Website-Visit-blue?style=flat-square)](https://example.com)
   [![Documentation](https://img.shields.io/badge/Docs-Read-green?style=flat-square)](https://docs.example.com)
@@ -16,13 +16,15 @@
 
 ## 🚀 About Us
 
-We are a team of Developers interested in everything code, looking to build a reputation for ourselves as efficient and reliable in all aspects of Technology and IT Solutions. Consisting of two developers with a wide range of different skill sets to make sure we can make your idea a reality.
+We are a two-developer team passionate about building efficient, reliable software and IT solutions. With complementary skill sets across full-stack development and infrastructure, we partner with clients to turn ideas into production-ready systems.
 
 ---
 
-## 📦 Key Projects
+## 📦 Featured Projects
 
-Currently, we have no Key Projects to show you. But, rest assured, we will soon. Maybe you can be the first?
+We are currently building our initial lineup of public projects—check back soon for updates! 
+
+Have a project in mind? Reach out to us below to be among our first featured builds.
 
 <!-- | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
@@ -32,6 +34,6 @@ Currently, we have no Key Projects to show you. But, rest assured, we will soon.
 
 ---
 
-## 🤝 Contributing & Community
+## 🤝 Get in Touch
 
-We welcome Questions with open arms, feel free to message either of us to get started and help make your ideas a reality.
+Have a question or want to discuss an idea? Feel free to reach out to either of our team members directly to get started.
