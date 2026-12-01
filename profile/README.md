@@ -1,6 +1,6 @@
 <!-- Optional: Centered Banner Image -->
 <div align="center">
-  <img src="profile/Omni-Banner.png" alt="Organization Banner" width="100%" />
+  <img src="https://github.com/Omni-Applications-UK/.github/blob/main/profile/Omni-Banner.png?raw=true" alt="Organization Banner" width="100%" />
   
   # Welcome to Omni-Applications!👋
   
