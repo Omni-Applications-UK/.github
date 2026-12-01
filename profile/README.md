@@ -1,6 +1,6 @@
 <!-- Optional: Centered Banner Image -->
 <div align="center">
-  <img src="https://link-to-your-banner.png" alt="Organization Banner" width="100%" />
+  <img src="profile/Omni-Banner.png" alt="Organization Banner" width="100%" />
   
   # Welcome to Omni-Applications!👋
   
